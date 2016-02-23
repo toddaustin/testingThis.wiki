@@ -2,4 +2,4 @@
 
 This is my [NewPage](Newpage)
 
-![](images/image.jpg)
+![](https://github.com/toddaustin/testingThis/wiki/images/image.jpg)
